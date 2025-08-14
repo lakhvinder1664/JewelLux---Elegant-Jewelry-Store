@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JewelLux - Premium jewelry store offering elegant necklaces, rings, bracelets and more. Handcrafted with finest materials.">
+  <title>JewelLux - Elegant Jewelry Store | Diamond Necklaces, Gold Rings, Silver Bracelets</title>
+  
+  <!-- CSS link -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Bootstrap link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Font link -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <i class="fas fa-gem me-2"></i>JewelLux
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Shop</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown">
+            Categories
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Necklaces</a></li>
+            <li><a class="dropdown-item" href="#">Rings</a></li>
+            <li><a class="dropdown-item" href="#">Bracelets</a></li>
+            <li><a class="dropdown-item" href="#">Earrings</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">All Collections</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <div class="d-flex">
+        <a href="#" class="nav-link me-3"><i class="fas fa-search"></i></a>
+        <a href="#" class="nav-link me-3"><i class="fas fa-user"></i></a>
+        <a href="#" class="nav-link position-relative">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-gold">3</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div>
+    <h1>Elegant Jewelry for Every Occasion</h1>
+    <p>Discover timeless designs & unmatched craftsmanship in our exclusive collection.</p>
+    <a href="#products" class="btn btn-light btn-lg mt-3 me-2">Shop Now</a>
+    <a href="#collections" class="btn btn-outline-light btn-lg mt-3">View Collections</a>
+  </div>
+</section>
+
+<!-- Categories Section -->
+<section id="collections" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Shop by Category</h2>
+    <div class="row g-4">
+      <div class="col-md-3 col-sm-6">
+        <a href="#" class="text-decoration-none">
+          <div class="category-card" style="background-image: url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80')">
+            <h3>Necklaces</h3>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <a href="#" class="text-decoration-none">
+          <div class="category-card" style="background-image: url('https://tse4.mm.bing.net/th/id/OIP.YNhP7-9_Mx0MJXQU1ivyDwHaHa?r=0&pid=ImgDet&w=184&h=184&c=7&dpr=1.3&o=7&rm=3')">
+            <h3>Rings</h3>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <a href="#" class="text-decoration-none">
+          <div class="category-card" style="background-image: url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80')">
+            <h3>Bracelets</h3>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <a href="#" class="text-decoration-none">
+          <div class="category-card" style="background-image: url('https://d2j6dbq0eux0bg.cloudfront.net/images/21854031/2480562091.jpg')">
+            <h3>Earrings</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="py-5">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-5">
+      <h2 class="fw-bold mb-0">Featured Collection</h2>
+      <a href="#" class="btn btn-outline-dark">View All</a>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card shadow-sm">
+          <div class="position-relative">
+            <img src="https://cdn.caratlane.com/media/catalog/product/J/L/JL03606-YGP600_1_lar.jpg" class="card-img-top" alt="Diamond Necklace">
+            <span class="product-badge">Bestseller</span>
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title">Diamond Elegance Necklace</h5>
+            <p class="card-text price">$499.99</p>
+            <div class="d-flex justify-content-center">
+              <a href="#" class="btn btn-outline-dark me-2" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick View</a>
+              <a href="#" class="btn btn-dark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card shadow-sm">
+          <div class="position-relative">
+            <img src="https://i5.walmartimages.com/seo/14K-Gold-Wedding-Band-Ring_c6227b2e-a272-4c4d-a4da-3746e7b728d0.872d9f2b5d3220f2ccc66e1ca0877c65.jpeg" class="card-img-top" alt="Gold Ring">
+            <span class="product-badge">New</span>
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title">Classic Gold Band Ring</h5>
+            <p class="card-text price">$199.99</p>
+            <div class="d-flex justify-content-center">
+              <a href="#" class="btn btn-outline-dark me-2" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick View</a>
+              <a href="#" class="btn btn-dark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card shadow-sm">
+          <img src="https://i.etsystatic.com/12112707/r/il/25ee4e/4828899306/il_600x600.4828899306_nshw.jpg" class="card-img-top" alt="Silver Bracelet">
+          <div class="card-body text-center">
+            <h5 class="card-title">Silver Charm Bracelet</h5>
+            <p class="card-text price">$149.99</p>
+            <div class="d-flex justify-content-center">
+              <a href="#" class="btn btn-outline-dark me-2" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick View</a>
+              <a href="#" class="btn btn-dark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card shadow-sm">
+          <div class="position-relative">
+            <img src="https://cdn.caratlane.com/media/catalog/product/U/E/UE00331-YG00PW_1_lar.jpg" class="card-img-top" alt="Pearl Earrings">
+            <span class="product-badge">Sale</span>
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title">Pearl Drop Earrings</h5>
+            <p class="card-text"><span class="text-muted text-decoration-line-through me-2">$129.99</span> <span class="price">$99.99</span></p>
+            <div class="d-flex justify-content-center">
+              <a href="#" class="btn btn-outline-dark me-2" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick View</a>
+              <a href="#" class="btn btn-dark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Banner Section -->
+<section class="py-5 bg-dark text-white">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Summer Sale - Up to 40% Off</h2>
+    <p class="lead mb-4">Limited time offer on selected items. Shop now before it's gone!</p>
+    <a href="#" class="btn btn-light btn-lg">Shop the Sale</a>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">What Our Customers Say</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testimonial-card text-center">
+          <img src="https://randomuser.me/api/portraits/women/32.jpg" class="testimonial-img" alt="Customer">
+          <div class="rating mb-3">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+          </div>
+          <p class="mb-3">"The diamond necklace exceeded my expectations. The quality is exceptional and it arrived beautifully packaged."</p>
+          <h5 class="mb-0">Sarah Johnson</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card text-center">
+          <img src="https://randomuser.me/api/portraits/men/45.jpg" class="testimonial-img" alt="Customer">
+          <div class="rating mb-3">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+          </div>
+          <p class="mb-3">"I bought the gold ring for my wife's anniversary and she absolutely loved it. The craftsmanship is outstanding."</p>
+          <h5 class="mb-0">Michael Chen</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card text-center">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" class="testimonial-img" alt="Customer">
+          <div class="rating mb-3">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+          </div>
+          <p class="mb-3">"Beautiful pieces and excellent customer service. My bracelet arrived quickly and looks even better in person."</p>
+          <h5 class="mb-0">Emily Rodriguez</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded" alt="About JewelLux">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-4">Our Story</h2>
+        <p class="lead">Crafting exquisite jewelry since 1985</p>
+        <p>At JewelLux, we believe jewelry is more than just an accessory - it's a symbol of elegance and personal style. Our handcrafted designs use the finest materials to create pieces that shine for a lifetime.</p>
+        <p>Each piece in our collection is meticulously crafted by skilled artisans who bring decades of experience to their work. We source only ethically mined gemstones and recycled precious metals to ensure our jewelry is as beautiful as it is responsible.</p>
+        <a href="#" class="btn btn-dark mt-3">Learn More About Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="newsletter">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Join Our Newsletter</h2>
+    <p class="lead mb-4">Subscribe to receive updates, access to exclusive deals, and more.</p>
+    <form class="row justify-content-center">
+      <div class="col-md-6 col-lg-4 mb-2 mb-md-0">
+        <input type="email" class="form-control form-control-lg" placeholder="Your Email Address">
+      </div>
+      <div class="col-md-4 col-lg-2">
+        <button type="submit" class="btn btn-light btn-lg w-100">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-5">Contact Us</h2>
+    <div class="row">
+      <div class="col-lg-5 mb-5 mb-lg-0">
+        <h4 class="mb-4">Get in Touch</h4>
+        <p class="mb-4">Have questions about our products or need assistance with your order? Our team is here to help.</p>
+        <div class="mb-4">
+          <h5><i class="fas fa-map-marker-alt me-2"></i> Our Store</h5>
+          <p>123 Jewelry Avenue, Diamond District, New York, NY 10001</p>
+        </div>
+        <div class="mb-4">
+          <h5><i class="fas fa-phone me-2"></i> Call Us</h5>
+          <p>(212) 555-1234</p>
+        </div>
+        <div class="mb-4">
+          <h5><i class="fas fa-envelope me-2"></i> Email Us</h5>
+          <p>info@jewellux.com</p>
+        </div>
+        <div class="mb-4">
+          <h5><i class="fas fa-clock me-2"></i> Hours</h5>
+          <p>Monday - Friday: 10am - 7pm<br>Saturday: 10am - 6pm<br>Sunday: 12pm - 5pm</p>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <form class="shadow p-4 rounded bg-white">
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-control" placeholder="Your First Name">
+            </div>
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-control" placeholder="Your Last Name">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Your Email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" placeholder="Your Phone Number">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Subject</label>
+            <select class="form-select">
+              <option selected>Select a subject</option>
+              <option>Product Inquiry</option>
+              <option>Order Status</option>
+              <option>Returns & Exchanges</option>
+              <option>Other Questions</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="5" placeholder="Your Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick View Modal -->
+<div class="modal fade quick-view-modal" id="quickViewModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+    <div class="modal-content">
+      <div class="modal-body">
+        <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="product-gallery">
+              <img src="https://images.unsplash.com/photo-1522336572468-97b06e8ef143?auto=format&fit=crop&w=800&q=80" class="img-fluid" alt="Product">
+              <div class="row mt-3 g-2">
+                <div class="col-3">
+                  <img src="https://images.unsplash.com/photo-1522336572468-97b06e8ef143?auto=format&fit=crop&w=800&q=80" class="img-fluid" alt="Thumbnail">
+                </div>
+                <div class="col-3">
+                  <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80" class="img-fluid" alt="Thumbnail">
+                </div>
+                <div class="col-3">
+                  <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=800&q=80" class="img-fluid" alt="Thumbnail">
+                </div>
+                <div class="col-3">
+                  <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80" class="img-fluid" alt="Thumbnail">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 p-4">
+            <h3 class="fw-bold">Diamond Elegance Necklace</h3>
+            <div class="rating mb-3">
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star-half-alt text-warning"></i>
+              <span class="ms-2">(42 reviews)</span>
+            </div>
+            <h4 class="price mb-4">$499.99</h4>
+            <p class="mb-4">This exquisite diamond necklace features a brilliant 0.5 carat center stone surrounded by smaller diamonds in a delicate 14k white gold setting. Perfect for special occasions or to elevate your everyday look.</p>
+            <div class="mb-4">
+              <h5 class="mb-2">Material</h5>
+              <div class="btn-group" role="group">
+                <input type="radio" class="btn-check" name="material" id="gold" autocomplete="off" checked>
+                <label class="btn btn-outline-dark" for="gold">14k Gold</label>
+                <input type="radio" class="btn-check" name="material" id="silver" autocomplete="off">
+                <label class="btn btn-outline-dark" for="silver">Sterling Silver</label>
+                <input type="radio" class="btn-check" name="material" id="platinum" autocomplete="off">
+                <label class="btn btn-outline-dark" for="platinum">Platinum</label>
+              </div>
+            </div>
+            <div class="mb-4">
+              <h5 class="mb-2">Chain Length</h5>
+              <select class="form-select">
+                <option selected>16 inches</option>
+                <option>18 inches</option>
+                <option>20 inches</option>
+                <option>22 inches</option>
+              </select>
+            </div>
+            <div class="d-flex align-items-center mb-4">
+              <div class="me-4">
+                <h5 class="mb-2">Quantity</h5>
+                <div class="input-group" style="width: 120px;">
+                  <button class="btn btn-outline-dark" type="button">-</button>
+                  <input type="text" class="form-control text-center" value="1">
+                  <button class="btn btn-outline-dark" type="button">+</button>
+                </div>
+              </div>
+              <div>
+                <h5 class="mb-2">In Stock</h5>
+                <p class="mb-0 text-success">Available (12 items)</p>
+              </div>
+            </div>
+            <div class="d-grid gap-2 d-md-block">
+              <button class="btn btn-dark me-md-2 mb-2" type="button">Add to Cart</button>
+              <button class="btn btn-outline-dark mb-2" type="button">Add to Wishlist</button>
+            </div>
+            <hr class="my-4">
+            <div class="d-flex">
+              <div class="me-4">
+                <p class="mb-1"><i class="fas fa-truck me-2"></i> Free Shipping</p>
+                <p class="mb-1"><i class="fas fa-undo me-2"></i> 30-Day Returns</p>
+              </div>
+              <div>
+                <p class="mb-1"><i class="fas fa-gem me-2"></i> Lifetime Warranty</p>
+                <p class="mb-1"><i class="fas fa-credit-card me-2"></i> Secure Payment</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+        <h5 class="text-white mb-4"><i class="fas fa-gem me-2"></i> JewelLux</h5>
+        <p>Premium jewelry crafted with passion and precision. Timeless designs for every occasion.</p>
+        <div class="social-icons mt-4">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+        <h5 class="text-white mb-4">Shop</h5>
+        <ul>
+          <li><a href="#">All Jewelry</a></li>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Best Sellers</a></li>
+          <li><a href="#">Sale Items</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+        <h5 class="text-white mb-4">Customer Service</h5>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Care Instructions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5 class="text-white mb-4">About JewelLux</h5>
+        <ul>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Ethical Sourcing</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="my-5 bg-secondary">
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-3 mb-md-0">
+        <p class="mb-0">© 2025 JewelLux. All Rights Reserved.</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <div class="payment-icons mb-3">
+          <img src="https://via.placeholder.com/40x25?text=Visa" alt="Visa">
+          <img src="https://via.placeholder.com/40x25?text=MC" alt="Mastercard">
+          <img src="https://via.placeholder.com/40x25?text=Amex" alt="American Express">
+          <img src="https://via.placeholder.com/40x25?text=PayPal" alt="PayPal">
+          <img src="https://via.placeholder.com/40x25?text=ApplePay" alt="Apple Pay">
+        </div>
+        <div>
+          <a href="#" class="text-muted me-3">Privacy Policy</a>
+          <a href="#" class="text-muted me-3">Terms of Service</a>
+          <a href="#" class="text-muted">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
